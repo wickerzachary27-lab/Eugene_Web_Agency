@@ -98,7 +98,7 @@ export default function AboutPage() {
             >
               {siteConfig.phone}
             </a>{" "}
-            or request a free quote online.
+            or email us for a free quote.
           </p>
           <Link
             href="/contact"
