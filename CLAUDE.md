@@ -30,9 +30,9 @@ This is a **Next.js 15 (App Router) + Tailwind CSS v4** static site template for
 
 Brand colors are applied with inline `style` props (`style={{ backgroundColor: siteConfig.colors.primary }}`), not Tailwind color classes, so swapping colors in the config takes effect immediately without touching CSS.
 
-### Contact page
+### Contact form
 
-`app/contact/page.tsx` has no form. `app/contact/ContactOptions.tsx` (a Server Component) shows a phone link and an email link built from `phone` and `email` in `config/site.ts`. Nothing is submitted through the site, so no email service, account, or key is needed. If a form is added later, it should only report success after the message has actually been accepted for delivery.
+`app/contact/page.tsx` is a Server Component; the form itself lives in `app/contact/ContactForm.tsx` (a Client Component). It is a demo form: it checks the required fields, sends and stores nothing, and then says "Nothing was sent." A notice above the fields says the same and links to `phone` and `email` from `config/site.ts`. To make it send, connect an email service, and only report success once that service has accepted the message.
 
 ### Deployment
 

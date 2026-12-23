@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { siteConfig } from "@/config/site";
-import ContactOptions from "./ContactOptions";
+import ContactForm from "./ContactForm";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -70,9 +70,9 @@ export default function ContactPage() {
               </div>
             </div>
 
-            {/* Call or email */}
+            {/* Form */}
             <div className="lg:col-span-3">
-              <ContactOptions />
+              <ContactForm />
             </div>
           </div>
         </div>
