@@ -32,7 +32,7 @@ Brand colors are applied with inline `style` props (`style={{ backgroundColor: s
 
 ### Contact form
 
-`app/contact/page.tsx` is a Server Component; the form itself lives in `app/contact/ContactForm.tsx` (a Client Component). The form currently simulates submission with a `setTimeout`. Replace that block with a real email service (Resend, Formspree, EmailJS, or a `app/api/contact/route.ts` handler).
+`app/contact/page.tsx` is a Server Component; the form itself lives in `app/contact/ContactForm.tsx` (a Client Component). It is a demo form: it checks the required fields, sends and stores nothing, and then says "Nothing was sent." A notice above the fields says the same and links to `phone` and `email` from `config/site.ts`. To make it send, connect an email service, and only report success once that service has accepted the message.
 
 ### Deployment
 

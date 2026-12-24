@@ -18,7 +18,7 @@ export default function ContactPage() {
         <div className="mx-auto max-w-3xl px-4">
           <h1 className="text-4xl font-extrabold tracking-tight">Get a Free Quote</h1>
           <p className="mt-4 text-white/80 text-lg">
-            Tell us about your project and we&apos;ll be in touch within one business day.
+            Call or email us about your project.
           </p>
         </div>
       </section>
