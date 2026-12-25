@@ -14,7 +14,7 @@ export default function Header() {
           {/* Business name */}
           <Link
             href="/"
-            className="font-bold tracking-tight leading-tight text-base sm:text-lg shrink-0"
+            className="font-bold tracking-tight leading-tight text-base sm:text-lg min-w-0"
             style={{ color: siteConfig.colors.primary }}
           >
             All Seasons Landscape Maintenance
@@ -41,10 +41,10 @@ export default function Header() {
           </nav>
 
           {/* Mobile: phone button + hamburger */}
-          <div className="flex md:hidden items-center gap-3">
+          <div className="flex md:hidden shrink-0 items-center gap-3">
             <a
               href={`tel:${siteConfig.phone.replace(/\D/g, "")}`}
-              className="rounded-full px-4 py-1.5 text-xs font-bold shadow-md"
+              className="rounded-full px-4 py-1.5 text-xs font-bold shadow-md whitespace-nowrap"
               style={{ backgroundColor: siteConfig.colors.accent, color: "#111" }}
             >
               Call Us
