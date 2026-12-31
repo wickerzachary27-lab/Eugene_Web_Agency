@@ -12,7 +12,7 @@ npm run lint     # ESLint
 
 ## Architecture
 
-This is a **Next.js 15 (App Router) + Tailwind CSS v4** static site template for local service businesses.
+This is a **Next.js 16 (App Router) + Tailwind CSS v4** static site template for local service businesses.
 
 ### Single config file pattern
 
