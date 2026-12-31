@@ -17,7 +17,7 @@ export default function Header() {
             className="font-bold tracking-tight leading-tight text-base sm:text-lg min-w-0"
             style={{ color: siteConfig.colors.primary }}
           >
-            All Seasons Landscape Maintenance
+            {siteConfig.name}
           </Link>
 
           {/* Desktop nav */}
