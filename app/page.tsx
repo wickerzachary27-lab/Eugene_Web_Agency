@@ -132,7 +132,7 @@ export default function HomePage() {
       <section className="py-20" style={{ backgroundColor: "#f9f6f0" }}>
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-14">
-            <h2 className="text-3xl font-bold text-gray-900">Why All Seasons?</h2>
+            <h2 className="text-3xl font-bold text-gray-900">Why {siteConfig.name}?</h2>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-10 text-center">
             {whyUs.map(({ Icon, heading, body }) => (
@@ -285,7 +285,7 @@ export default function HomePage() {
 
       {/* ── Sticky mobile call button ── */}
       <a
-        href="tel:5415794393"
+        href={`tel:${siteConfig.phone.replace(/\D/g, "")}`}
         className="fixed bottom-6 right-6 z-50 md:hidden rounded-full px-6 py-3 text-sm font-bold shadow-xl transition-opacity hover:opacity-90"
         style={{ backgroundColor: siteConfig.colors.accent, color: "#111" }}
       >
